@@ -30,7 +30,7 @@
   "devDependencies": {
     "@biomejs/biome": "2.5.15",
     "@playwright/test": "^1.64.0",
-    "@types/papaparse": "^5.5.2",
+    "@types/papaparse": "^5.5.3",
     "@wxt-dev/auto-icons": "^1.1.2",
     "esbuild": "^0.28.2",
     "happy-dom": "21.0.3",
