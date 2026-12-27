@@ -42,7 +42,7 @@
   "private": true,
   "packageManager": "pnpm@12.10.1",
   "dependencies": {
-    "diff": "^9.0.0",
+    "diff": "^10.0.1",
     "papaparse": "^5.7.0"
   }
 }
